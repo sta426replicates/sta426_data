@@ -1,2 +1,6 @@
 entrypoints:
-  default: run.R
+  default: schurch2016.R
+  schurch2016: schurch2016.R
+  ipf: ipf.R
+  psoriasis: psoriasis.R
+  kirc: kirc.R
