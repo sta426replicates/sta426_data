@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this module, please cite it and the original dataset as below."
-title: "sta426_data: Schurch et al. (2016) yeast WT vs snf2 RNA-seq counts"
+message: "If you use this module, please cite it and the original datasets as below."
+title: "sta426_data: highly replicated RNA-seq datasets for the replicate benchmark"
 abstract: >-
-  Omnibenchmark data module. Exports the highly replicated S. cerevisiae
-  wild-type vs snf2 RNA-seq count matrix of Schurch et al. (2016), as distributed
-  by the Bioconductor package HighlyReplicatedRNASeq, as a raw count table and
-  sample sheet.
+  Omnibenchmark data module with one entrypoint per dataset. Exports two-group
+  RNA-seq datasets with many biological replicates (yeast snf2 knockout, human
+  pulmonary fibrosis, psoriasis and kidney carcinoma) as raw count tables and
+  sample sheets in a shared format.
 authors:
   - given-names: "FIRSTNAME"
     family-names: "LASTNAME"
@@ -31,3 +31,27 @@ references:
       - family-names: Ahlmann-Eltze
         given-names: Constantin
     url: https://bioconductor.org/packages/HighlyReplicatedRNASeq
+  - type: article
+    title: "Chronic Hypersensitivity Pneumonitis, an Interstitial Lung Disease with Distinct Molecular Signatures"
+    authors: [{family-names: Furusawa, given-names: Haruhiko}, {name: "et al."}]
+    journal: American Journal of Respiratory and Critical Care Medicine
+    year: 2020
+    doi: 10.1164/rccm.202001-0134OC
+  - type: article
+    title: "Transcriptome Analysis of Psoriasis in a Large Case-Control Sample: RNA-Seq Provides Insights into Disease Mechanisms"
+    authors: [{family-names: Li, given-names: Bingshan}, {name: "et al."}]
+    journal: Journal of Investigative Dermatology
+    year: 2014
+    doi: 10.1038/jid.2014.28
+  - type: article
+    title: "Comprehensive molecular characterization of clear cell renal cell carcinoma"
+    authors: [{name: "The Cancer Genome Atlas Research Network"}]
+    journal: Nature
+    year: 2013
+    doi: 10.1038/nature12222
+  - type: article
+    title: "recount3: summaries and queries for large-scale RNA-seq expression and splicing"
+    authors: [{family-names: Wilks, given-names: Christopher}, {name: "et al."}]
+    journal: Genome Biology
+    year: 2021
+    doi: 10.1186/s13059-021-02533-6
